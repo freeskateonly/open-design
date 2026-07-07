@@ -1,0 +1,26 @@
+{
+  "candidateId": "10037a0e-0bd2-4b87-8a47-111ab11009ea",
+  "projectId": "6b844d72-6971-400d-b1db-00964b3687ac",
+  "runId": "b6b960e1-0201-4060-bd02-eea567d294db",
+  "conversationId": "d58ba876-0d91-49d6-a1c6-115eed2ceeae",
+  "provenance": {
+    "summary": "Detected from mrap8yye-2026-06-11-stage1-skeleton.md, mrap8yye-2026-06-14-stage2-integrations.md after a successful run.",
+    "detectedAt": 1783432079268
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "mrap8yye-2026-06-11-stage1-skeleton.md",
+      "label": "mrap8yye-2026-06-11-stage1-skeleton.md",
+      "size": 41559,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "mrap8yye-2026-06-14-stage2-integrations.md",
+      "label": "mrap8yye-2026-06-14-stage2-integrations.md",
+      "size": 36784,
+      "copied": true
+    }
+  ]
+}
